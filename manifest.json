@@ -1,0 +1,1 @@
+{"name": "Tủ sách nghe", "short_name": "Tủ sách nghe", "lang": "vi", "start_url": "./", "scope": "./", "display": "standalone", "background_color": "#33102f", "theme_color": "#33102f", "icons": [{"src": "icon.png", "sizes": "512x512", "type": "image/png"}]}
