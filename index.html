@@ -384,4 +384,4 @@ icons();$('oR').textContent=String(rate).replace('.',',')+'×';
   for(const k in pos)pos[k]=doi(k,pos[k]);ls.set('tsn-pos',pos);
   route();if(window.claude?.use)sync()})();
 }
-</script><script>navigator.serviceWorker?.register('sw.js').then(r=>addEventListener('online',()=>r.update().catch(()=>{}))).catch(()=>{});</script></body></html>
+</script><script>if(navigator.serviceWorker?.controller)navigator.serviceWorker.addEventListener('controllerchange',()=>{if(document.getElementById('player').hidden&&navigator.mediaSession?.playbackState!=='playing')location.reload()});navigator.serviceWorker?.register('sw.js').then(r=>addEventListener('online',()=>r.update().catch(()=>{}))).catch(()=>{});</script></body></html>
